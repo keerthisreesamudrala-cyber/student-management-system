@@ -20,7 +20,6 @@ A full-stack web application for managing student records with CRUD operations, 
 ## Tech Stack
 
 ### Frontend
-
 - React.js
 - JavaScript
 - HTML
@@ -28,7 +27,6 @@ A full-stack web application for managing student records with CRUD operations, 
 - Vite
 
 ### Backend
-
 - Node.js
 - Express.js
 - MongoDB
@@ -36,29 +34,31 @@ A full-stack web application for managing student records with CRUD operations, 
 
 ## Project Structure
 
+```text
 student-management-system/
 ├── controllers/
-│ └── studentController.js
+│   └── studentController.js
 ├── models/
-│ └── Student.js
+│   └── Student.js
 ├── routes/
-│ └── studentRoutes.js
+│   └── studentRoutes.js
 ├── frontend/
-│ └── React application
+│   └── React application
 ├── db.js
 ├── server.js
 ├── package.json
 └── .gitignore
+```
 
 ## REST API
 
-| Method | Endpoint        | Description         |
-| ------ | --------------- | ------------------- |
-| GET    | `/students`     | Get students        |
-| GET    | `/students/:id` | Get a student by ID |
-| POST   | `/students`     | Add a student       |
-| PUT    | `/students/:id` | Update a student    |
-| DELETE | `/students/:id` | Delete a student    |
+| Method | Endpoint | Description |
+|--------|----------|-------------|
+| GET | `/students` | Get students |
+| GET | `/students/:id` | Get a student by ID |
+| POST | `/students` | Add a student |
+| PUT | `/students/:id` | Update a student |
+| DELETE | `/students/:id` | Delete a student |
 
 The GET endpoint also supports search, filtering, sorting, and pagination using query parameters.
 
