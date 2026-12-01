@@ -28,7 +28,7 @@ function App() {
     setLoading(true);
     setMessage("");
     fetch(
-      `http://localhost:3000/students?search=${search}&department=${department}&year=${year}&section=${section}&sort=${sort}&page=${page}&limit=10`,
+      `https://student-management-system-db7y.onrender.com/students?search=${search}&department=${department}&year=${year}&section=${section}&sort=${sort}&page=${page}&limit=10`,
     )
       .then((response) => {
         return response.json();
@@ -62,7 +62,7 @@ function App() {
   };
 
   const handleDelete = (id) => {
-    fetch(`http://localhost:3000/students/${id}`, {
+    fetch(`https://student-management-system-db7y.onrender.com/students/${id}`, {
       method: "DELETE",
     })
       .then((response) => {
@@ -171,8 +171,8 @@ function App() {
             };
 
             const url = editId
-              ? `http://localhost:3000/students/${editId}`
-              : "http://localhost:3000/students";
+              ? `https://student-management-system-db7y.onrender.com/students/${editId}`
+              : "https://student-management-system-db7y.onrender.com/students";
 
             const method = editId ? "PUT" : "POST";
 

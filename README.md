@@ -94,7 +94,7 @@ node server.js
 The backend runs on:
 
 ```text
-http://localhost:3000
+https://student-management-system-db7y.onrender.com
 ```
 
 ### 5. Start the frontend
